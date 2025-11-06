@@ -1,0 +1,43 @@
+.about-container {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  min-height: 70vh;        /* adjust height as needed */
+  padding: 2rem;
+  background: #1b2a42;
+}
+
+.about-content {
+  text-align: center;
+  color: #fff;
+  max-width: 700px;
+}
+
+.about-content h1 {
+  font-size: 2rem;
+  color: #58a6ff;
+  margin-bottom: 1rem;
+}
+
+.about-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+/* ====== Footer Section ====== */
+footer {
+  background: #0d1b2a;
+  color: #ffffff;
+  text-align: center;       /* centers text */
+  padding: 1rem 0;          /* top & bottom spacing */
+  font-size: 1rem;
+  border-top: 1px solid #1e2b45;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+footer p {
+  margin: 0;
+  color: #a8d8ff;           /* soft blue tone for text */
+  letter-spacing: 0.5px;
+}

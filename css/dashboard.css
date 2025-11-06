@@ -1,0 +1,174 @@
+/* Dashboard container */
+.dashboard-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+  color: #fff;
+}
+
+/* Search input */
+#search {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: #0d1b2a;
+  color: #fff;
+}
+
+/* Grid container for coin cards */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  gap: 20px;
+}
+
+/* Card styling */
+.card {
+  background: #1a2433;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Coin header (image + name + button) */
+.coin-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.coin-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.coin-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #58a6ff;
+}
+
+.coin-header button {
+  margin-left: auto;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #007bff;
+  color: #fff;
+  font-weight: 500;
+}
+
+.coin-header button:hover {
+  background: #0056b3;
+}
+
+/* Coin data inside card */
+.coin-data p {
+  margin: 3px 0;
+  font-size: 0.9rem;
+}
+
+/* Error message */
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row on tablet */
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr; /* 1 card per row on mobile */
+  }
+
+  #search {
+    font-size: 0.9rem;
+  }
+}
+/* Favorites section */
+#favorites {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 2rem;
+  background: #1a2433;
+  border-radius: 10px;
+  color: #fff;
+}
+
+#favorites h2 {
+  margin: 10px 0;
+  color: #58a6ff;
+}
+
+#favList {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#favList li {
+  background: #007bff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+#favList li {
+  background: #007bff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#favList li button.delete-fav {
+  background: #ff4d4f;
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  font-size: 14px;
+  line-height: 18px;
+  text-align: center;
+  padding: 0;
+}
+
+#favList li button.delete-fav:hover {
+  background: #d9363e;
+}
+/* ====== Footer Section ====== */
+footer {
+  background: #0d1b2a;
+  color: #ffffff;
+  text-align: center;       /* centers text */
+  padding: 1rem 0;          /* top & bottom spacing */
+  font-size: 1rem;
+  border-top: 1px solid #1e2b45;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+footer p {
+  margin: 0;
+  color: #a8d8ff;           /* soft blue tone for text */
+  letter-spacing: 0.5px;
+}

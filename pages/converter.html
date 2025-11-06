@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter & Market Movers – CryptoDash</title>
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/component.css" />
+  <link rel="stylesheet" href="../css/converter.css" />
+</head>
+<body>
+  <!-- Header -->
+  <div id="header"></div>
+
+  <main class="converter-page">
+  <section class="converter-section">
+    <div class="converter-box">
+      <h1>🌍 Currency Converter</h1>
+      <div class="converter-form">
+        <input type="number" id="usdAmount" placeholder="Enter amount" />
+        <div class="currency-selects">
+          <select id="fromCurrency"></select>
+          <span>→</span>
+          <select id="toCurrency"></select>
+        </div>
+        <button id="convertBtn">Convert</button>
+      </div>
+      <p id="result">Enter an amount to convert.</p>
+    </div>
+  </section>
+
+  <section class="market-movers">
+    <h2>🔥 Top Gainers & Losers</h2>
+    <div class="gainers-losers">
+      <div class="gainers">
+        <h3>Top Gainers</h3>
+        <ul id="gainersList"></ul>
+      </div>
+      <div class="losers">
+        <h3>Top Losers</h3>
+        <ul id="losersList"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <!-- Footer -->
+  <div id="footer"></div>
+
+  <script src="../js/loader.js"></script>
+  <script type="module" src="../js/converter.js"></script>
+</body>
+</html>

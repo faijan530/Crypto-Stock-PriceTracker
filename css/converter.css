@@ -1,0 +1,152 @@
+/* Main layout */
+.converter-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(10, 14, 30, 0.9);
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+/* Converter section centered vertically */
+.converter-section {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* vertical center */
+  align-items: center;     /* horizontal center */
+  width: 100%;
+  min-height: 70vh;
+}
+
+/* Converter box styling */
+.converter-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Heading */
+.converter-box h1 {
+  color: #42b3ff;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* Input + selects */
+.converter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.converter-form input {
+  width: 80%;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  outline: none;
+}
+
+/* Currency dropdowns */
+.currency-selects {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.currency-selects select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #58a6ff;
+  background: #0d1117;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.currency-selects option {
+  background: #0d1117;
+  color: #fff;
+}
+
+/* Button */
+#convertBtn {
+  background: #42b3ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#convertBtn:hover {
+  background: #3a9ce0;
+}
+
+/* Result text */
+#result {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+/* Gainers & Losers section */
+.market-movers {
+  text-align: center;
+  margin-top: 40px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.gainers-losers {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.gainers, .losers {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 12px;
+  width: 280px;
+}
+
+.gainers h3, .losers h3 {
+  color: #42b3ff;
+  margin-bottom: 10px;
+}
+
+.green { color: #4caf50; }
+.red { color: #ff5252; }
+
+.gainers-losers ul {
+  list-style: none;
+  padding: 0;
+}
+
+.gainers-losers li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 6px 0;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.gainers-losers img {
+  margin-right: 8px;
+  border-radius: 50%;
+}

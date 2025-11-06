@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coin Details – CryptoDash</title>
+
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/component.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/coinsDetails.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="coin-details-container">
+    <div class="coin-card">
+      <h1 id="coinName" class="coin-title">Coin Details</h1>
+
+      <div id="coinInfo" class="coin-info">
+        <p><strong>Current Price:</strong> $<span id="price">0</span></p>
+        <p><strong>24h Change:</strong> <span id="change">0</span>%</p>
+        <p><strong>Market Cap:</strong> $<span id="marketCap">0</span></p>
+      </div>
+
+      <div class="chart-wrapper">
+        <canvas id="priceChart"></canvas>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+   <script src="../js/loader.js"></script>
+  <script type="module" src="../js/coins.js"></script>
+
+</body>
+</html>
+

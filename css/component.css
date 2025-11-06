@@ -1,0 +1,206 @@
+/* ====== Card Styles ====== 
+/* ====== Card Styles ====== */
+/* ====== Card Styles ====== */
+.card {
+  padding: 1.5rem;
+  background: #1b2a42;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 255, 255, 0.4);
+}
+
+/* ====== Button Styles ====== */
+button {
+  padding: 0.6rem 1.2rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: #00b4d8;
+  transform: translateY(-2px);
+}
+
+/* ====== Error Message ====== */
+.error {
+  color: #ff4d4f;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* ====== Favorites List ====== */
+#favList li {
+  padding: 0.6rem;
+  background: #2a3b5c;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#favList button.delete-fav {
+  background: #ff4d4f;
+  border: none;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#favList button.delete-fav:hover {
+  background: #d9363e;
+  transform: scale(1.05);
+}
+
+/* ====== Header (Navbar) ====== */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d1b2a;
+  padding: 1rem 3rem;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #1e2b45;
+}
+
+/* ====== Logo Section ====== */
+.site-header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-header .logo img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.site-header .logo span {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #00eaff;
+  letter-spacing: 1px;
+  text-shadow: 0 0 12px #00eaff;
+}
+
+/* ====== Nav Links ====== */
+.site-header .nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2.5rem;
+}
+
+.site-header .nav a {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  color: #e0e6ff;
+  transition: all 0.3s ease;
+}
+
+.site-header .nav a:hover {
+  color: #00eaff;
+  text-shadow: 0 0 8px #00eaff, 0 0 15px #00eaff;
+}
+
+.site-header .nav a.active {
+  color: #00b4d8;
+  border-bottom: 2px solid #00b4d8;
+  padding-bottom: 2px;
+}
+
+/* ====== Dark Mode Toggle ====== */
+.theme-toggle {
+  margin-left: 2rem;
+  background: transparent;
+  border: 2px solid #00eaff;
+  color: #00eaff;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: #00eaff;
+  color: #0d1b2a;
+  transform: rotate(15deg);
+}
+
+/* ====== Responsive Navbar ====== */
+@media (max-width: 768px) {
+  .site-header {
+    flex-wrap: wrap;
+    padding: 1rem;
+  }
+
+  .site-header .nav {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    background: #10182b;
+    padding: 1rem 0;
+    margin-top: 0.5rem;
+    border-top: 1px solid #1f2a44;
+    border-radius: 8px;
+  }
+
+  .site-header .nav a {
+    font-size: 1.4rem;
+  }
+
+  .theme-toggle {
+    align-self: center;
+    margin-top: 0.5rem;
+  }
+}
+
+/* ====== Smooth Theme Transition ====== */
+body {
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+/* ====== Footer Styling ====== */
+.site-footer {
+  background: #0d1b2a;
+  color: #a8d8ff;
+  text-align: center;
+  padding: 1rem 0;
+  border-top: 1px solid #1e2b45;
+  margin-top: 3rem;
+  font-size: 1rem;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.site-footer p {
+  margin: 0;
+  color: #a8d8ff;
+}
+
+.site-footer p:hover {
+  color: #00eaff;
+  text-shadow: 0 0 8px #00eaff;
+}
